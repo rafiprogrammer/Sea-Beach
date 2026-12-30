@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Illustration of shaded coconut palms beside the Sugandha shoreline with turquoise water and green hills">
+  <defs>
+    <linearGradient id="coveSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7fc3cf"/>
+      <stop offset="100%" stop-color="#e9f4e8"/>
+    </linearGradient>
+    <linearGradient id="coveSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d9aa5"/>
+      <stop offset="100%" stop-color="#207381"/>
+    </linearGradient>
+    <linearGradient id="coveSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3dfbd"/>
+      <stop offset="100%" stop-color="#d7b78c"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#coveSky)"/>
+  <circle cx="180" cy="120" r="46" fill="#fff6d8" opacity="0.9"/>
+  <g fill="#ffffff" opacity="0.55">
+    <ellipse cx="480" cy="110" rx="130" ry="16"/>
+    <ellipse cx="690" cy="150" rx="100" ry="14"/>
+  </g>
+  <path d="M0 330 C90 270 180 240 280 265 C360 285 410 320 500 310 C600 298 680 250 780 265 C840 275 880 300 900 315 L900 350 L0 350 Z" fill="#4c8a78"/>
+  <path d="M0 350 C110 320 210 295 320 315 C420 332 520 345 640 325 C740 308 830 320 900 340 L900 365 L0 365 Z" fill="#356f63"/>
+  <rect y="350" width="900" height="130" fill="url(#coveSea)"/>
+  <g stroke="#d6f3f0" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M60 405 q70 -10 140 0 t140 0"/>
+    <path d="M480 390 q70 -10 140 0 t140 0"/>
+    <path d="M200 450 q90 -12 180 0 t180 0"/>
+  </g>
+  <path d="M0 475 Q240 455 480 480 T900 465 L900 620 L0 620 Z" fill="url(#coveSand)"/>
+  <path d="M0 475 Q240 455 480 480 T900 465" fill="none" stroke="#ffffff" stroke-width="11" opacity="0.8"/>
+
+  <!-- Palm canopy framing the upper corners -->
+  <g fill="#1c4b45">
+    <path d="M-20 0 C90 40 180 110 230 200 L205 215 C155 130 70 65 -20 30 Z"/>
+    <path d="M100 80 C40 70 -10 90 -40 140 C10 115 55 115 115 120 Z"/>
+    <path d="M145 130 C100 110 60 125 25 175 C75 150 115 155 160 165 Z"/>
+    <path d="M180 175 C150 150 110 160 80 210 C125 185 165 190 200 205 Z"/>
+    <path d="M210 210 C190 180 160 180 130 225 C170 205 200 210 230 228 Z"/>
+  </g>
+  <g fill="#235a51">
+    <path d="M920 0 C820 45 740 115 690 205 L715 220 C765 135 850 70 920 35 Z"/>
+    <path d="M800 85 C860 75 910 95 940 145 C890 120 845 120 785 125 Z"/>
+    <path d="M755 135 C800 115 840 130 875 180 C825 155 785 160 740 170 Z"/>
+    <path d="M720 180 C750 155 790 165 820 215 C775 190 735 195 700 210 Z"/>
+  </g>
+
+  <!-- Coconuts & a low beach swing -->
+  <g fill="#8b6240">
+    <circle cx="192" cy="205" r="10"/><circle cx="210" cy="215" r="9"/>
+  </g>
+  <g stroke="#6c4c35" stroke-width="4" fill="none">
+    <path d="M660 250 L660 430"/><path d="M800 250 L800 430"/>
+    <path d="M640 410 L820 410" stroke-width="6"/>
+  </g>
+  <rect x="690" y="418" width="100" height="10" rx="4" fill="#a97147"/>
+  <ellipse cx="740" cy="450" rx="65" ry="8" fill="#a27c55" opacity="0.3"/>
+</svg>

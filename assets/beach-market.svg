@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Illustration of Sugandha Beach Market at dusk with colorful stalls, textiles and hanging lamps">
+  <defs>
+    <linearGradient id="marketSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f3b57"/>
+      <stop offset="60%" stop-color="#5b637d"/>
+      <stop offset="100%" stop-color="#c98a70"/>
+    </linearGradient>
+    <radialGradient id="bulbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe4a1" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffe4a1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#marketSky)"/>
+  <rect y="300" width="900" height="90" fill="#2a4c61"/>
+  <rect y="390" width="900" height="230" fill="#b48b66"/>
+  <path d="M0 390 Q450 370 900 390" fill="none" stroke="#f2d9b7" stroke-width="7" opacity="0.55"/>
+
+  <!-- String lights -->
+  <path d="M0 75 Q225 135 450 85 T900 95" fill="none" stroke="#1d2b3c" stroke-width="3"/>
+  <g fill="url(#bulbGlow)">
+    <circle cx="90" cy="101" r="45"/><circle cx="220" cy="116" r="45"/>
+    <circle cx="350" cy="102" r="45"/><circle cx="480" cy="85" r="45"/>
+    <circle cx="610" cy="90" r="45"/><circle cx="740" cy="107" r="45"/>
+    <circle cx="850" cy="100" r="45"/>
+  </g>
+  <g fill="#ffdf95">
+    <circle cx="90" cy="101" r="7"/><circle cx="220" cy="116" r="7"/>
+    <circle cx="350" cy="102" r="7"/><circle cx="480" cy="85" r="7"/>
+    <circle cx="610" cy="90" r="7"/><circle cx="740" cy="107" r="7"/>
+    <circle cx="850" cy="100" r="7"/>
+  </g>
+
+  <!-- Stalls -->
+  <g transform="translate(30 230)">
+    <rect width="240" height="240" fill="#6f5341"/>
+    <path d="M-10 0 L250 0 L232 50 L8 50 Z" fill="#d4624b"/>
+    <path d="M55 0 L95 0 L88 50 L48 50 Z M145 0 L185 0 L178 50 L138 50 Z" fill="#f6e5c8"/>
+    <rect x="12" y="92" width="216" height="110" fill="#423026"/>
+    <g fill="#e8b768">
+      <rect x="28" y="112" width="24" height="68" rx="10"/>
+      <rect x="64" y="106" width="24" height="74" rx="10"/>
+      <rect x="100" y="116" width="24" height="64" rx="10"/>
+      <rect x="136" y="108" width="24" height="72" rx="10"/>
+      <rect x="172" y="114" width="24" height="66" rx="10"/>
+    </g>
+    <circle cx="120" cy="72" r="30" fill="url(#bulbGlow)"/>
+  </g>
+
+  <g transform="translate(320 215)">
+    <rect width="260" height="255" fill="#66503e"/>
+    <path d="M-10 0 L270 0 L252 52 L8 52 Z" fill="#2b8a8b"/>
+    <path d="M65 0 L105 0 L98 52 L58 52 Z M160 0 L200 0 L193 52 L153 52 Z" fill="#f6e5c8"/>
+    <rect x="12" y="96" width="236" height="120" fill="#3d2e25"/>
+    <!-- folded textiles -->
+    <g>
+      <rect x="26" y="118" width="60" height="80" fill="#d75f4b"/>
+      <rect x="30" y="126" width="52" height="12" fill="#f5d99f"/>
+      <rect x="30" y="150" width="52" height="12" fill="#f5d99f"/>
+      <rect x="100" y="118" width="60" height="80" fill="#e6b25f"/>
+      <rect x="104" y="132" width="52" height="12" fill="#2b7b85"/>
+      <rect x="104" y="158" width="52" height="12" fill="#2b7b85"/>
+      <rect x="174" y="118" width="60" height="80" fill="#4d8c88"/>
+      <rect x="178" y="128" width="52" height="12" fill="#f5d99f"/>
+      <rect x="178" y="154" width="52" height="12" fill="#f5d99f"/>
+    </g>
+    <circle cx="130" cy="74" r="30" fill="url(#bulbGlow)"/>
+  </g>
+
+  <g transform="translate(630 235)">
+    <rect width="240" height="235" fill="#6f5341"/>
+    <path d="M-10 0 L250 0 L232 48 L8 48 Z" fill="#e0a44f"/>
+    <path d="M55 0 L95 0 L88 48 L48 48 Z M145 0 L185 0 L178 48 L138 48 Z" fill="#f8ecd6"/>
+    <rect x="12" y="90" width="216" height="110" fill="#423026"/>
+    <g fill="#d98b5f">
+      <circle cx="55" cy="150" r="18"/><circle cx="105" cy="155" r="16"/>
+      <circle cx="155" cy="148" r="19"/><circle cx="205" cy="155" r="16"/>
+    </g>
+    <circle cx="120" cy="68" r="30" fill="url(#bulbGlow)"/>
+  </g>
+
+  <!-- Crowd silhouettes -->
+  <g fill="#1f2e3d" opacity="0.9">
+    <circle cx="300" cy="475" r="12"/><path d="M284 490 q16 -9 32 0 l8 72 h-48 z"/>
+    <circle cx="345" cy="482" r="10"/><path d="M331 495 q14 -8 28 0 l6 67 h-40 z"/>
+    <circle cx="600" cy="478" r="11"/><path d="M585 492 q15 -9 30 0 l8 70 h-46 z"/>
+    <circle cx="645" cy="488" r="9"/><path d="M633 500 q12 -7 24 0 l5 62 h-34 z"/>
+  </g>
+</svg>

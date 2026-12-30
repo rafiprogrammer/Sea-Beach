@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of Sugandha Beach at golden hour with palms, hills, fishing boats and gentle waves">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#204b63"/>
+      <stop offset="34%" stop-color="#5e8ca0"/>
+      <stop offset="68%" stop-color="#e8a97a"/>
+      <stop offset="100%" stop-color="#f7d4a3"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d2" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ffd08a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffd08a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b7f93"/>
+      <stop offset="45%" stop-color="#2b647a"/>
+      <stop offset="100%" stop-color="#1d4e63"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7c598"/>
+      <stop offset="55%" stop-color="#d9b282"/>
+      <stop offset="100%" stop-color="#c69a6b"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d6a6e"/>
+      <stop offset="100%" stop-color="#2c5359"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffdfa4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffdfa4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1050" cy="420" r="330" fill="url(#sunGlow)"/>
+  <circle cx="1050" cy="420" r="72" fill="#fff0c6" opacity="0.95"/>
+
+  <!-- Soft clouds -->
+  <g fill="#fbe3c4" opacity="0.32">
+    <ellipse cx="260" cy="210" rx="190" ry="24"/>
+    <ellipse cx="360" cy="195" rx="110" ry="18"/>
+    <ellipse cx="1280" cy="170" rx="220" ry="26"/>
+    <ellipse cx="1180" cy="188" rx="120" ry="16"/>
+    <ellipse cx="760" cy="280" rx="150" ry="14"/>
+  </g>
+
+  <!-- Birds -->
+  <g fill="none" stroke="#1d3e4c" stroke-width="3.5" stroke-linecap="round" opacity="0.7">
+    <path d="M540 270 q12 -12 24 0 q12 -12 24 0"/>
+    <path d="M620 235 q9 -9 18 0 q9 -9 18 0"/>
+    <path d="M490 315 q8 -8 16 0 q8 -8 16 0"/>
+  </g>
+
+  <!-- Distant hill range meeting the Bay of Bengal -->
+  <path d="M0 500 C120 470 210 435 320 440 C420 445 470 475 560 480 C640 484 700 455 780 458 C850 460 900 490 980 492 L980 560 L0 560 Z" fill="url(#hills)" opacity="0.75"/>
+  <path d="M1140 495 C1230 445 1320 410 1410 430 C1490 447 1540 480 1600 470 L1600 560 L1140 560 Z" fill="url(#hills)" opacity="0.85"/>
+
+  <!-- Sea -->
+  <rect x="0" y="495" width="1600" height="215" fill="url(#sea)"/>
+  <!-- Sun reflection -->
+  <path d="M1010 495 L1090 495 L1145 710 L955 710 Z" fill="url(#shimmer)" opacity="0.6"/>
+  <g stroke="#f6d5a6" stroke-linecap="round" opacity="0.55">
+    <path d="M990 512 h120" stroke-width="3"/>
+    <path d="M975 534 h150" stroke-width="3"/>
+    <path d="M960 560 h180" stroke-width="2.5"/>
+    <path d="M945 590 h210" stroke-width="2.5"/>
+    <path d="M930 624 h240" stroke-width="2"/>
+  </g>
+
+  <!-- Wave lines -->
+  <g stroke="#a9d0d8" stroke-linecap="round" fill="none" opacity="0.45">
+    <path d="M40 560 q60 -8 120 0 t120 0" stroke-width="2.5"/>
+    <path d="M360 600 q70 -10 140 0 t140 0" stroke-width="2.5"/>
+    <path d="M660 545 q50 -7 100 0 t100 0" stroke-width="2"/>
+    <path d="M1200 580 q60 -10 120 0 t120 0" stroke-width="2.5"/>
+    <path d="M80 655 q90 -12 180 0 t180 0" stroke-width="3"/>
+    <path d="M1180 660 q80 -12 160 0 t160 0" stroke-width="3"/>
+  </g>
+
+  <!-- Fishing boats -->
+  <g transform="translate(360 520)">
+    <path d="M0 18 L96 18 L82 34 L14 34 Z" fill="#1c3d4a"/>
+    <path d="M48 18 L48 -42 L82 12 Z" fill="#f0dfc2" opacity="0.9"/>
+    <path d="M44 -36 L44 18" stroke="#1c3d4a" stroke-width="3"/>
+    <circle cx="16" cy="8" r="3" fill="#ffd58a"/>
+  </g>
+  <g transform="translate(1320 535) scale(0.8)">
+    <path d="M0 18 L96 18 L82 34 L14 34 Z" fill="#1c3d4a"/>
+    <path d="M48 18 L48 -42 L82 12 Z" fill="#e8cfae" opacity="0.85"/>
+    <path d="M44 -36 L44 18" stroke="#1c3d4a" stroke-width="3"/>
+  </g>
+
+  <!-- Shoreline foam + sand -->
+  <path d="M0 690 C260 660 440 725 760 700 C1060 677 1330 730 1600 685 L1600 900 L0 900 Z" fill="url(#sand)"/>
+  <path d="M0 690 C260 660 440 725 760 700 C1060 677 1330 730 1600 685" fill="none" stroke="#fdf3e4" stroke-width="14" opacity="0.85"/>
+  <path d="M0 718 C260 688 440 753 760 728 C1060 705 1330 758 1600 713" fill="none" stroke="#fdf3e4" stroke-width="5" opacity="0.45"/>
+  <path d="M120 790 q180 -18 360 4" fill="none" stroke="#b98f60" stroke-width="3" opacity="0.35"/>
+  <path d="M980 820 q220 -22 440 0" fill="none" stroke="#b98f60" stroke-width="3" opacity="0.35"/>
+
+  <!-- Palm trees on the left -->
+  <g fill="#17333c">
+    <path d="M120 900 C138 740 150 610 190 470 L205 474 C168 615 158 750 148 900 Z"/>
+    <path d="M190 470 C140 440 90 448 45 480 C95 472 140 482 188 480 Z"/>
+    <path d="M190 470 C160 415 120 385 70 380 C115 410 150 450 186 480 Z"/>
+    <path d="M190 470 C215 410 260 382 320 385 C265 410 225 450 196 480 Z"/>
+    <path d="M190 470 C240 445 290 450 340 490 C285 470 235 478 194 482 Z"/>
+    <path d="M190 470 C195 420 215 375 250 340 C230 390 210 435 198 480 Z"/>
+    <circle cx="184" cy="490" r="7"/>
+    <circle cx="197" cy="495" r="6"/>
+  </g>
+  <g fill="#1f4049" opacity="0.9">
+    <path d="M40 900 C50 790 62 700 92 610 L104 614 C76 705 65 795 60 900 Z"/>
+    <path d="M92 610 C55 585 20 590 -10 615 C30 605 62 615 90 618 Z"/>
+    <path d="M92 610 C70 560 35 535 5 535 C42 560 68 595 90 618 Z"/>
+    <path d="M92 610 C120 560 160 540 205 548 C160 565 122 595 98 618 Z"/>
+    <path d="M92 610 C135 590 175 598 205 628 C165 610 128 616 96 620 Z"/>
+  </g>
+
+  <!-- Beach umbrella and a couple on the right -->
+  <g transform="translate(1380 745)">
+    <ellipse cx="0" cy="48" rx="46" ry="8" fill="#a2794f" opacity="0.35"/>
+    <path d="M0 -10 L0 46" stroke="#6b4d36" stroke-width="4"/>
+    <path d="M-52 0 Q0 -56 52 0 Z" fill="#d97555"/>
+    <path d="M-26 0 Q0 -56 0 0 Z" fill="#f4e2c6"/>
+    <path d="M0 0 Q26 -56 26 0 Z" fill="#f4e2c6"/>
+    <circle cx="-76" cy="30" r="7" fill="#17333c"/>
+    <path d="M-83 38 L-69 38 L-65 62 L-87 62 Z" fill="#17333c"/>
+    <circle cx="-58" cy="34" r="6" fill="#17333c"/>
+    <path d="M-64 41 L-52 41 L-48 62 L-68 62 Z" fill="#c96b4b"/>
+  </g>
+
+  <!-- Vignette -->
+  <rect width="1600" height="900" fill="none" stroke="#0d2b36" stroke-opacity="0.08" stroke-width="60"/>
+</svg>

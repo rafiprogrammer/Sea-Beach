@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Illustration of a quiet morning beach walk along Sugandha Beach with palm trees, footprints and gentle surf">
+  <defs>
+    <linearGradient id="morningSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ecbd6"/>
+      <stop offset="70%" stop-color="#d9eef0"/>
+      <stop offset="100%" stop-color="#fdf0d8"/>
+    </linearGradient>
+    <linearGradient id="morningSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a9aa8"/>
+      <stop offset="100%" stop-color="#2b7a8c"/>
+    </linearGradient>
+    <linearGradient id="morningSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2dcb8"/>
+      <stop offset="100%" stop-color="#d9b98d"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#morningSky)"/>
+  <circle cx="720" cy="150" r="58" fill="#fff5d4" opacity="0.9"/>
+  <g fill="#ffffff" opacity="0.6">
+    <ellipse cx="180" cy="135" rx="120" ry="20"/>
+    <ellipse cx="260" cy="122" rx="70" ry="14"/>
+    <ellipse cx="540" cy="95" rx="110" ry="16"/>
+  </g>
+  <path d="M0 315 C120 280 210 255 310 268 C400 280 470 310 560 305 L620 340 L0 340 Z" fill="#5c8f87" opacity="0.65"/>
+  <rect y="315" width="900" height="155" fill="url(#morningSea)"/>
+  <g stroke="#d9f3f2" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.65">
+    <path d="M60 380 q70 -10 140 0 t140 0"/>
+    <path d="M460 360 q60 -9 120 0 t120 0"/>
+    <path d="M120 430 q90 -12 180 0 t180 0"/>
+    <path d="M580 435 q80 -10 160 0 t160 0"/>
+  </g>
+  <path d="M0 465 Q230 440 460 470 T900 455 L900 620 L0 620 Z" fill="url(#morningSand)"/>
+  <path d="M0 465 Q230 440 460 470 T900 455" fill="none" stroke="#ffffff" stroke-width="12" opacity="0.8"/>
+
+  <!-- Footprints -->
+  <g fill="#be9b70" opacity="0.55">
+    <ellipse cx="380" cy="540" rx="9" ry="16" transform="rotate(-18 380 540)"/>
+    <ellipse cx="425" cy="565" rx="9" ry="16" transform="rotate(14 425 565)"/>
+    <ellipse cx="470" cy="588" rx="9" ry="16" transform="rotate(-18 470 588)"/>
+    <ellipse cx="515" cy="610" rx="9" ry="16" transform="rotate(14 515 610)"/>
+    <ellipse cx="290" cy="515" rx="8" ry="14" transform="rotate(-18 290 515)"/>
+    <ellipse cx="330" cy="538" rx="8" ry="14" transform="rotate(14 330 538)"/>
+  </g>
+
+  <!-- Coconut palms -->
+  <g fill="#1f4d4a">
+    <path d="M92 620 C105 490 118 390 150 270 L164 272 C132 395 120 495 112 620 Z"/>
+    <path d="M150 270 C100 240 55 248 10 282 C60 268 105 280 148 280 Z"/>
+    <path d="M150 270 C120 215 80 185 35 182 C80 210 115 250 146 280 Z"/>
+    <path d="M150 270 C180 210 225 182 275 190 C225 215 185 252 156 280 Z"/>
+    <path d="M150 270 C205 245 255 252 300 290 C248 270 200 278 154 282 Z"/>
+    <path d="M150 270 C155 220 175 175 210 145 C190 195 170 240 158 280 Z"/>
+  </g>
+  <g fill="#2b6259">
+    <path d="M810 620 C820 520 830 440 855 350 L866 352 C842 442 832 522 826 620 Z"/>
+    <path d="M855 350 C815 328 780 334 748 360 C788 350 820 360 853 360 Z"/>
+    <path d="M855 350 C832 305 800 282 765 280 C800 305 826 338 851 360 Z"/>
+    <path d="M855 350 C880 305 915 285 950 290 C915 312 885 340 860 360 Z"/>
+  </g>
+
+  <!-- Beach bicycle -->
+  <g transform="translate(620 520)" stroke="#2c4d52" stroke-width="4" fill="none">
+    <circle cx="0" cy="45" r="30"/>
+    <circle cx="115" cy="45" r="30"/>
+    <path d="M0 45 L45 45 L75 5 L115 45 M45 45 L75 5 L62 -10 L45 -10 M105 -5 L115 45"/>
+    <path d="M40 -10 h26" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

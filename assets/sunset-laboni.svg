@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Illustration of a golden sunset at Laboni Point near Sugandha Beach with umbrellas and silhouettes">
+  <defs>
+    <linearGradient id="sunsetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#574f78"/>
+      <stop offset="40%" stop-color="#c47376"/>
+      <stop offset="75%" stop-color="#f0a66e"/>
+      <stop offset="100%" stop-color="#ffd79a"/>
+    </linearGradient>
+    <linearGradient id="sunsetSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a96b72"/>
+      <stop offset="45%" stop-color="#6b536e"/>
+      <stop offset="100%" stop-color="#33425c"/>
+    </linearGradient>
+    <linearGradient id="sunsetSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3b183"/>
+      <stop offset="100%" stop-color="#a97757"/>
+    </linearGradient>
+    <radialGradient id="sunsetHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0c4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffc37a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#sunsetSky)"/>
+  <circle cx="450" cy="300" r="250" fill="url(#sunsetHalo)"/>
+  <circle cx="450" cy="300" r="68" fill="#fff1c8"/>
+  <g fill="#ffcf9a" opacity="0.3">
+    <ellipse cx="170" cy="150" rx="140" ry="16"/>
+    <ellipse cx="720" cy="120" rx="160" ry="18"/>
+    <ellipse cx="540" cy="210" rx="120" ry="12"/>
+  </g>
+  <path d="M0 355 C100 330 190 305 280 325 C340 338 380 352 450 350 L450 380 L0 380 Z" fill="#5b4c64" opacity="0.45"/>
+  <path d="M650 355 C740 320 820 300 900 315 L900 380 L650 380 Z" fill="#5b4c64" opacity="0.5"/>
+  <rect y="345" width="900" height="145" fill="url(#sunsetSea)"/>
+  <path d="M415 345 L485 345 L535 490 L365 490 Z" fill="#ffcf91" opacity="0.55"/>
+  <g stroke="#ffd9a2" stroke-linecap="round" opacity="0.5">
+    <path d="M405 365 h90" stroke-width="3"/><path d="M395 390 h110" stroke-width="3"/>
+    <path d="M385 420 h130" stroke-width="2.5"/><path d="M375 452 h150" stroke-width="2"/>
+  </g>
+  <path d="M0 480 Q220 455 450 485 T900 470 L900 620 L0 620 Z" fill="url(#sunsetSand)"/>
+  <path d="M0 480 Q220 455 450 485 T900 470" fill="none" stroke="#f9dfbc" stroke-width="10" opacity="0.7"/>
+
+  <!-- Umbrellas and silhouettes -->
+  <g transform="translate(155 495)">
+    <path d="M0 -10 L0 68" stroke="#352e3a" stroke-width="4"/>
+    <path d="M-58 0 Q0 -62 58 0 Z" fill="#3b3b4e"/>
+    <ellipse cx="0" cy="70" rx="45" ry="7" fill="#7d5747" opacity="0.4"/>
+  </g>
+  <g transform="translate(740 500)">
+    <path d="M0 -10 L0 65" stroke="#352e3a" stroke-width="4"/>
+    <path d="M-52 0 Q0 -55 52 0 Z" fill="#3b3b4e"/>
+    <ellipse cx="0" cy="67" rx="40" ry="7" fill="#7d5747" opacity="0.4"/>
+  </g>
+  <g fill="#252b3a">
+    <circle cx="440" cy="510" r="11"/>
+    <path d="M425 524 q15 -9 30 0 l7 64 h-44 z"/>
+    <circle cx="478" cy="516" r="9"/>
+    <path d="M465 528 q13 -8 26 0 l6 60 h-38 z"/>
+    <circle cx="330" cy="525" r="8"/>
+    <path d="M319 536 q11 -7 22 0 l5 52 h-32 z"/>
+  </g>
+  <ellipse cx="455" cy="590" rx="70" ry="9" fill="#66483c" opacity="0.35"/>
+  <g fill="none" stroke="#252b3a" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M620 195 q10 -10 20 0 q10 -10 20 0"/>
+    <path d="M680 220 q8 -8 16 0 q8 -8 16 0"/>
+  </g>
+</svg>
